@@ -38,9 +38,11 @@
     .deli-landing .hero__message .deli-shop-button{width:min(100%,320px);margin-top:clamp(16px,2.5vh,28px)}
     @media(max-width:760px){
       .deli-landing .hero{min-height:86svh}
-      .deli-landing .hero__layout{flex:0 0 auto;min-height:0;grid-template-rows:auto;align-content:start;align-items:start;row-gap:0}
+      .deli-landing .hero__layout{display:flex;flex:1 0 auto;flex-direction:column;min-height:max(0px,calc(86svh - var(--hero-mobile-top) - var(--hero-mobile-bottom)));align-items:stretch;gap:0}
       .deli-landing .hero__background{height:max(100%,111svh)}
-      .deli-landing .hero__message{align-items:center;text-align:center}
+      .deli-landing .hero__message{flex:1 0 auto;align-items:center;text-align:center}
+      .deli-landing .hero__message .hero-copy{margin-bottom:clamp(16px,2.5svh,28px)}
+      .deli-landing .hero__message .deli-shop-button{flex-shrink:0;margin-top:auto}
       .deli-landing .hero__message .title-lockup,.deli-landing .hero__message .hero-copy,.deli-landing .hero__message .title-kicker{text-align:center}
       .deli-landing .hero__message .title-lockup h1{align-items:center}
       .deli-landing .conditions{padding-top:12px}
